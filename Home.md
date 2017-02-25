@@ -2,7 +2,7 @@ This project explores TDD, pair programming, testing, and architectural descript
 
 ## Architecture
 
-Architects: Brenden and Mica
+Architects: Brendan and Mica
 
 Due Wednesday, March 1, in class.
 
