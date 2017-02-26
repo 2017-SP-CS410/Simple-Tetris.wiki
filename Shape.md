@@ -4,7 +4,7 @@ The Character c given to the constructor can be one of 7 possiblities ["I","J","
 It is then used to get the X,Y pair and Color out of SHAPE_COORDINATES and SHAPE_COLORS respectively to create the blocks of that shape.
 Additionally the Character c is used to grab the proper Rotation Stratagy out of SHAPE_ROTATIONS for r.
 ## Instance Variables
-### SHAPE_COORDINATES :: Map<Character, Integer[][]> :: Private
+### SHAPE_COORDINATES :: Map\<Character, Integer[][]\> :: Private
 This is a Hash Table with a Character as the key and the value being an array of x,y pairs that represent the coordinates for each of the four blocks in a Tetromino.
 ### SHAPE_COLORS :: Map<Character, Color> :: Private
 This is a Hash Table with a Character as the key and the value being the Color for a Tetromino
