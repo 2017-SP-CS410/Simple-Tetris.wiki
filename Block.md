@@ -21,8 +21,26 @@ Subtracts the velocity from the cy value and ceilings the result in order to obt
 #### Examples
     Block b1 = new Block(20, 20, Color.blue);
     b1.drop(0.1);
-    System.out.println(b1.y + ":" + b1.cy) // 20:19.9
-    b1.drop(1);
-    System.out.println(b1.y + ":" + b1.cy) // 19:18.9
+    System.out.println(b1.y + ":" + b1.cy); // 20:19.9
+    b1.drop(1.0);
+    System.out.println(b1.y + ":" + b1.cy); // 19:18.9
 ### drop(Integer l) -> void :: Public
-
+l is the number of blocks to drop the block
+Drops the y and cy values by l
+This is used when blocks need to be instantly dropped like after a line clear or when a Shape is moving at a speed that dropping with a velocity would put the block inside another block
+#### Examples
+    Block b1 = new Block(20, 20, Color.blue);
+    b1.drop(1);
+    System.out.println(b1.y + ":" + b1.cy); // 19:19.0
+### move(boolean d) -> boolean :: Public
+d is the direction the block wants to move in. False: Left, True: Right <br />
+move the block in the described direction by 1 if it can. <br />
+Return if the block moved or not
+#### Examples
+    Block b1 = new Block(20, 20, Color.blue);
+    res = b1.move(true);
+    System.out.println(b1.x + ":" + res); // 20,False
+    res = b1.move(false);
+    System.out.println(b1.x + ":" + res); // 19,True
+### paint(Graphics g) -> void :: Public
+Paints the block to the screen using graphics g. <br />
