@@ -1,5 +1,4 @@
 # Block
-### Constructor(int x, int y, Color c)
 ## Instance Variables
 ### WIDTH, HEIGHT :: Integer :: Private
 Used for painting the block. <br />
