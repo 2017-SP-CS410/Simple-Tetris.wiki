@@ -20,8 +20,18 @@ The Array of Blocks that make of the Tetromino
 ### r :: Rotation :: Public
 The Rotation Stratagy for that Tetromino
 ## Methods
-### drop(double v, Map\<Integer[], Block\> bs, int h) -> void :: Public
+### drop(double v, Map\<Integer[], Block\> bs) -> void :: Public
+v is downwards velocity <br />
+bs is the stack <br />
+<br />
+This method is in three parts <br />
+See if the shape is on the stack if it is then call lock. <br />
+If the shape is not on the stack find the distance between the shape and the stack. If that is less than v drop the blocks onto the stack. <br />
+Finally, if neither of those two conditions happen drop all the blocks in the shape with velocity v
 ### dropHard(Map\<Integer[], Block\> bs) -> void :: Public
+bs is the stack <br />
+<br />
+Drop the blocks in this shape as far down as they can go on the stack
 ### move(boolean d) -> void :: Public
 ### rotate(boolean d) -> void :: Public
 ### paint(Graphics g) -> void :: Public
