@@ -58,5 +58,6 @@ Used to instantiate SHAPE_COLORS <br />
 Use the left most column in the picture below for the colors
 ### init_rot() -> Map\<Character, Rotate\> :: Private
 Used to instantiate SHAPE_ROTATIONS <br />
-Match the character with an instance of the corresponding Rotation Strategy.
+Match the character with an instance of the corresponding Rotation Strategy. <br />
+<br />
 ![SRS Rotations](https://tetris.wiki/images/3/3d/SRS-pieces.png)
