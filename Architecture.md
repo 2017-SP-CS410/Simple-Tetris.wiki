@@ -1,9 +1,13 @@
 # Architecture
 ## UML Diagram
-<imagemap>
-![UML](https://cloud.githubusercontent.com/assets/26032990/23348568/9f042a12-fc68-11e6-8060-59d194b086b2.png)
-square 50 50 200 200 default [https://github.com/2017-SP-CS410/Simple-Tetris/wiki/Block]
-</imagemap>
+
+
+<img usemap="#image-map" src="https://cloud.githubusercontent.com/assets/26032990/23348568/9f042a12-fc68-11e6-8060-59d194b086b2.png">
+
+<map name="image-map">
+      <area shape="poly" coords="0,0,50,0,0,200,200,200">
+      
+</map>
 ## Classes
 [[Block]] <br />
 [[Tetromino]] <br />
