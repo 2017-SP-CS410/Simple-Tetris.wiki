@@ -19,5 +19,5 @@ Look at this page for information as to how its going to work. <br />
 ## Classes
 There is one Rotation class for each of the Tetrominos. <br />
 The rotation for each of the Tetrominos is discribed in this picture <br />
-Note that the O Tetromino should never be kicked
+Note that the O Tetromino should never be kicked <br />
 ![SRS Rotations](https://tetris.wiki/images/3/3d/SRS-pieces.png)
