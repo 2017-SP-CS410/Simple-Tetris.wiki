@@ -5,7 +5,7 @@
 <map name="Map" id="Map">
       <area 
             shape="rect" 
-            coords="0,0,500,500" 
+            coords="200,200,500,500" 
             href="..."
       >
 </map>
