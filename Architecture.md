@@ -3,9 +3,8 @@
 
 
 <img usemap="#image-map" src="https://cloud.githubusercontent.com/assets/26032990/23348568/9f042a12-fc68-11e6-8060-59d194b086b2.png">
-
 <map name="image-map">
-      <area shape="poly" coords="0,0,50,0,0,200,200,200">
+      <area shape="poly" coords="0,0,200,0,0,200,200,200">
       
 </map>
 ## Classes
