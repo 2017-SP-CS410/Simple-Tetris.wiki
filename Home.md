@@ -1,4 +1,5 @@
-![](http://wiki.western.edu/mcis/index.php?title=File:UML_Tetris.png)This project explores TDD, pair programming, testing, and architectural description.  Everyone needs to keep a diary on this project.
+[[(http://wiki.western.edu/mcis/index.php?title=File:UML_Tetris.png)]]
+This project explores TDD, pair programming, testing, and architectural description.  Everyone needs to keep a diary on this project.
 
 ## Architecture
 
