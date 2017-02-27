@@ -2,7 +2,7 @@
 ## UML Diagram
 ## Classes
 [[Block]] <br />
-[[Shape]] <br />
+[[Tetromino]] <br />
 [[Rotate]] <br />
 [[Misc. Methods]] <br />
 #### Convention for instance variables
