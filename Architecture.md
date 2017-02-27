@@ -8,7 +8,7 @@
 </map>
 
 <picture>
-    <source srcset="https://cloud.githubusercontent.com/assets/26032990/23348901/9b803c66-fc6b-11e6-8c75-8d684b309a8a.png="(min-width: 768px)" />
+    <source srcset="https://cloud.githubusercontent.com/assets/26032990/23348901/9b803c66-fc6b-11e6-8c75-8d684b309a8a.png="(min-width: 200px)" />
     <img srcset="9b803c66-fc6b-11e6-8c75-8d684b309a8a.png" alt="Sample pic" />
 </picture>
 
