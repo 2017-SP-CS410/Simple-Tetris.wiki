@@ -13,7 +13,10 @@ If kick returns false then don't rotate the Tetromino
 d is the direction of rotation, False: counterclockwise, True: clockwise <br />
 rotated is the blocks of the Tetromino after it is rotated <br />
 stack is the current current stack <br />
-This method tries to shift the tetromino to a near by spot. <br />
-Look at this page for imformation as to how its going to work.
+This method tries to shift the Tetromino to a near by spot. <br />
+Look at this page for information as to how its going to work. <br />
 [[Kicking]]
 ## Classes
+There is one Rotation class for each of the Tetrominos. <br />
+The rotation for each of the Tetrominos is discribed in this picture <br />
+![SRS Rotations](https://tetris.wiki/images/3/3d/SRS-pieces.png)
