@@ -1,10 +1,12 @@
 # Architecture
 ## UML Diagram
-<img usemap="#image-map" src="https://cloud.githubusercontent.com/assets/26032990/23348901/9b803c66-fc6b-11e6-8c75-8d684b309a8a.png">
+<img src="https://cloud.githubusercontent.com/assets/26032990/23348901/9b803c66-fc6b-11e6-8c75-8d684b309a8a.png"
+     usemap="#map">
 
-<map id = "Map" name="image-map">
-      <area shape="rect" coords="0,0,500,500" href="...">
-
+<map name="map">
+      <area shape="rect" 
+            coords="0,0,500,500" 
+            href="...">
 </map>
 
 ## Classes
