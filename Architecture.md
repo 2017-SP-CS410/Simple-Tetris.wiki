@@ -6,7 +6,7 @@
       <area 
             shape="rect" 
             coords="0,0,500,500" 
-            href="..."
+            href="https://github.com/2017-SP-CS410/Simple-Tetris/wiki/Block"
       >
 </map>
 
