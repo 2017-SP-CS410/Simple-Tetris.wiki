@@ -1,8 +1,8 @@
 # Architecture
 ## UML Diagram
 <img src="https://cloud.githubusercontent.com/assets/26032990/23348901/9b803c66-fc6b-11e6-8c75-8d684b309a8a.png"
-     usemap="#Map"/>
-<map name="Map">
+     usemap="#UML"/>
+<map name="UML">
 <area shape="rect" coords="0,0,500,500" href="https://github.com/2017-SP-CS410/Simple-Tetris/wiki/Block"                   alt="Block">
 </map>
 
