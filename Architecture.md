@@ -2,7 +2,13 @@
 ## UML Diagram
 <img src="https://cloud.githubusercontent.com/assets/26032990/23348901/9b803c66-fc6b-11e6-8c75-8d684b309a8a.png"
      usemap="#map">
-
+<map name="map" id="map">
+      <area 
+            shape="rect" 
+            coords="0,0,500,500" 
+            href="..."
+      >
+</map>
 
 
 ## Classes
