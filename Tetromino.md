@@ -12,7 +12,7 @@ untilLock is the number of times lock has been called so far
 ### locking :: Boolean
 A boolean condition to check say if the Tetronimo is in the loocking process.
 ### rotations :: P2[][] :: Constructor
-These are the possible rotations a Tetromino can be in
+These are the possible rotations a Tetromino can be in using the following diagram where the point is at 0, 0
 ## Methods
 ### drop(double v, Map\<Integer[], Block\> bs) -> void :: Public
 v is downwards velocity <br />
@@ -40,5 +40,4 @@ bs is the stack <br />
 If the Tetromino is not on the stack it cannot be locked so return false. <br />
 If the Tetromino can be locked then check if the proper amount of time have passed by looking at untilLock and LOCK_TIME. <br />
 If the proper amount of time has passed then add the blocks in Tetromino to the stack and set locked to true to locked.
-### init_cor() -> Map\<Character, Integer[][]\> :: Private
 ![SRS Rotations](https://tetris.wiki/images/3/3d/SRS-pieces.png)
