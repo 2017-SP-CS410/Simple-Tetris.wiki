@@ -13,6 +13,6 @@
 [[Rotate]] <br />
 [[Misc. Methods]] <br />
 #### Convention for instance variables
-name :: Type :: Public/Private :: [Constructor]
+name :: Type :: [Constructor]
 #### Convention for methods
-name(Arguments) -> Return Type :: Public/Private
+name(Arguments) -> Return Type
