@@ -2,7 +2,7 @@ This project explores TDD, pair programming, testing, and architectural descript
 
 ## Architecture
 
-Architects: Brendan and Mica
+Architects: [Brendan](https://github.com/MystiriodisLykos) and [Mica](https://github.com/micascheid)
 
 Due Wednesday, March 1, in class.
 
@@ -17,10 +17,10 @@ Due Monday, March 6
 
 Team 1:
 * Devs: Dan, Anthony
-* Testers: Asher, Jack
+* Testers: [Asher](https://github.com/codebikeclimb), Jack
 
 Team 2: 
-* Devs: Lisa, Colter
+* Devs: [Lisa](https://github.com/LAHowe), Colter
 * Testers: Adam, Tyler
 
 Team 3:
@@ -32,4 +32,4 @@ Perform tests and develop a visualizer of the coverage information.
 
 Due Monday, March 13
 
-* Devs/Testers: Tucker, Caleb, Brenda
+* Devs/Testers: Tucker, [Caleb](https://github.com/TheLastPea), Brenda
