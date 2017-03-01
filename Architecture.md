@@ -7,6 +7,7 @@
 </map>
 
 ## Classes
+[[P2]] <br />
 [[Block]] <br />
 [[Tetromino]] <br />
 [[Rotate]] <br />
