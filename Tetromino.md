@@ -1,5 +1,5 @@
 # Tetromino
-## Constructor(Character c)
+## Constructor(P2[][] rotations, boolean shift)
 The Character c given to the constructor can be one of 7 possiblities ["I","J","L","O","S","T","Z"] for the 7 Tetrominos.
 It is then used to get the X,Y pair and Color out of TETROMINO_COORDINATES and TETROMINO_COLORS respectively to create the blocks of that Tetromino.
 Additionally the Character c is used to grab the proper Rotation Stratagy out of TETROMINO_ROTATIONS for r.
