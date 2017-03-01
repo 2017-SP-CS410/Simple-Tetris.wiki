@@ -27,8 +27,10 @@ v is downwards velocity <br />
 stack is the current stack <br />
 <br />
 If the Tetronimo is in the locking state do one of two things and don't do anything else
+   
 * Tell the Tetronimo to lock if untilLock == 0   
 * Decrement untilLock by 1   
+
 Add v to current y position   
 Check for intersections   
 If there was an intersection remove v from current y position and move the blocks down as far as they can go
