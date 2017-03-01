@@ -10,7 +10,6 @@
 [[P2]] <br />
 [[Block]] <br />
 [[Tetromino]] <br />
-[[Rotate]] <br />
 [[Misc. Methods]] <br />
 #### Convention for instance variables
 name :: Type :: [Constructor]
