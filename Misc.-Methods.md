@@ -1,34 +1,36 @@
 # Misc. Methods
-##Instance Variables needed
-### score :: Integer :: Private
+##Instance Variables
+### score :: Integer
 Score of the game
-### level :: Int :: Private
+### level :: Int
 Current level the game is on
-### current_Tet :: Tetromino :: Private
+### current_Tet :: Tetromino
 The Tetromino that is currently falling
-### gravity :: Double :: Private
+### gravity :: Double
 This is the variable that is given to current_Tet when drop is called on it    
 Max is 20
+### animationState :: Boolean
+Is animation currently going on?
 ### deleteLines(Block[] bs) -> void :: Public
-bs are the Blocks that just got locked into by a shape    
-Check if any of the locked in blocks are over the well   
-If any of them do then call gameOver(False)
-Check if any of the provided blocks cause there to be a whole line   
-If a line of Blocks is found remove them from the stack and call updateScore with the number of lines cleared
-Finally call nextTetromino
-### nextTetromino(boolean cleared) -> void :: Public
-cleared tells nextTetromino if a line was cleared
-Replaces the current_Tet with a new semi randomly picked Tetromino   
-The way a Tetromino is going to be picked is by using the concept of a bag with all the Tetrominos in it.   
-A Tetromino is randomly pulled out of the bag and that becomes the next Tetromino and it is not put back into the bag.
-Once the bag is empty all the Tetrominos get put back in.    
-nextTetromino also increase the level by 1, but will stop increasing at 99, 199, 299, 399, etc. until a line is cleared.
-Once 999 is cleared call gameOver with win
-Also increase the gravity by .02 the Max Gravity for each level block
+This gets called whenever a Tetromino get locked in   
+   
+Check if there are any not nulls in stack[0] or stack[1]. If there is call game over because a Tetronimo has locked off screen.   
+   
+Check if any lines have been cleared   
+If some have tell score to update with the number of cleared lines   
+change animation state   
+   
+Increase the level up to 99, 199, 299, ... Once those levels are reached 1 line must be cleared for the level to advance.   
+If level 999 was cleared call gameOver(True)
+Increase the gravity by .02 the Max Gravity for each level block
 
 |0-99|100-199|200-299|300-399|400-499|500-599|600-699|700-799|800-899|900-999|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |2|4|6|8|10|12|14|16|18|20|
+
+call nextTetromino
+### nextTetromino() -> void :: Public
+Randomly picks the next Tetronimo
 ### updateScore(Integer lines) -> void :: Public
 Simply updates the score value based on the number of lines cleared    
 
