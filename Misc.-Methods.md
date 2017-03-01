@@ -12,7 +12,7 @@ Max is 20
 ### animationState :: Boolean
 Is animation currently going on?
 ## Methods
-### deleteLines(Block[] bs) -> void :: Public
+### deleteLines() -> void :: Public
 This gets called whenever a Tetromino get locked in   
    
 Check if there are any not nulls in stack[0] or stack[1]. If there is call game over because a Tetronimo has locked off screen.   
