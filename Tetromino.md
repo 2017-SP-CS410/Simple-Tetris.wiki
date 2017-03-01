@@ -50,7 +50,7 @@ Derive the grid coordinates using the rotationState, rotations, and current.
 If any of the grid coordinates are in stack and not null return true because there was an intersection.   
 If not return false.
 ### lock(Block[][] stack) -> boolean :: Private
-stack is the stack <br />
+stack is the current stack <br />
     
 Derive the grid coordinates using the rotationState, rotations, and current.  
 Add blocks to the stack using the grid coordinates and the color.
