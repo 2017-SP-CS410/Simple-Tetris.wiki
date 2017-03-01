@@ -11,6 +11,7 @@ This is the variable that is given to current_Tet when drop is called on it
 Max is 20
 ### animationState :: Boolean
 Is animation currently going on?
+## Methods
 ### deleteLines(Block[] bs) -> void :: Public
 This gets called whenever a Tetromino get locked in   
    
