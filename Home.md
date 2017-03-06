@@ -24,7 +24,7 @@ Team 2:
 * Testers: Adam, Tyler
 
 Team 3:
-* Devs: Luke, Jesse
+* Devs: [Luke](https://github.com/lmgllc), [Jesse](https://github.com/yourwifeandkids)
 * Testers: Diana, Dalton
 
 ## Integration
@@ -32,4 +32,4 @@ Perform tests and develop a visualizer of the coverage information.
 
 Due Monday, March 13
 
-* Devs/Testers: Tucker, [Caleb](https://github.com/TheLastPea), Brenda
+* Devs/Testers: [Tucker](https://github.com/TuckerDonovan), [Caleb](https://github.com/TheLastPea), Brenda
