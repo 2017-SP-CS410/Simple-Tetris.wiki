@@ -1,10 +1,11 @@
 # Architecture
 ## UML Diagram
 ## Classes
-[[P2]] <br />
-[[Block]] <br />
-[[Tetromino]] <br />
-[[Misc. Methods (Depricated)]] <br />
+[[P2]]   
+[[Block]]   
+[[Tetromino]]   
+[[GameState]]    
+[[Misc. Methods (Depricated)]]    
 #### Convention for instance variables
 name :: Type :: [Constructor]
 #### Convention for methods
