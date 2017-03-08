@@ -2,7 +2,7 @@ This project explores TDD, pair programming, testing, and architectural descript
 
 == Architecture ==
 
-Architects: [Brendan](https://github.com/MystiriodisLykos) and [Mica]((https://github.com/micascheid))
+Architects: [Brendan](https://github.com/MystiriodisLykos) and [Mica](https://github.com/micascheid)
 
 Due Wednesday, March 1, in class.
 
