@@ -17,9 +17,9 @@ The amount of time that has passed since we got a lock signal
 ### int[4] deletedLines 
 These are the blocks that animateLineDel will act on
 
-### [[/GamePlay]] gp 
+### [[GamePlay]] gp 
 This has all the Game Play methods
-### [[/Skin]] s
+### [[Skin]] s
 This has all the graphics methods
 
 ## Methods 
