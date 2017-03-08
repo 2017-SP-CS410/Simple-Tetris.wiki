@@ -1,3 +1,4 @@
+# Depricated
 # Misc. Methods
 ##Instance Variables
 ### score :: Integer
