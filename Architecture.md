@@ -4,7 +4,7 @@
 [[P2]] <br />
 [[Block]] <br />
 [[Tetromino]] <br />
-[[Misc. Methods]] <br />
+[[Misc. Methods (Depricated)]] <br />
 #### Convention for instance variables
 name :: Type :: [Constructor]
 #### Convention for methods
