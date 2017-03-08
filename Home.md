@@ -1,6 +1,6 @@
 This project explores TDD, pair programming, testing, and architectural description.  Everyone needs to keep a diary on this project.
 
-== Architecture ==
+## Architecture
 
 Architects: [Brendan](https://github.com/MystiriodisLykos) and [Mica](https://github.com/micascheid)
 
@@ -10,7 +10,7 @@ Create an architectural specification for a tetris game.  Define all classes and
 
 [[Architecture]]
 
-== Build ==
+## Build 
 Build out each component and add component tests.  Add coverage information to the executing program.
 
 Due Monday, March 6
