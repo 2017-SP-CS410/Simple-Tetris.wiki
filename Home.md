@@ -25,7 +25,7 @@ Team 2: Geometry
 
 Team 3: Integration
 * Devs: [Luke](https://github.com/lmgllc), [Jesse](https://github.com/yourwifeandkids)
-* Testers:[Diana](https://github.com/drijks), Dalton
+* Testers: [Diana](https://github.com/drijks), Dalton
 
 Teat 4: Skin
 * Devs: [Tucker](https://github.com/TuckerDonovan), [Caleb](https://github.com/TheLastPea), [Brenda](https://github.com/Brenda-Suarez)
