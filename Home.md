@@ -20,7 +20,7 @@ Team 1: Game Play
 * Testers: [Asher](https://github.com/codebikeclimb), [Jack](https://github.com/GaperGaps4theWin)
 
 Team 2: Geometry
-* Devs: [Lisa](https://github.com/LAHowe), Colter
+* Devs: [Lisa](https://github.com/LAHowe), [Colter](https://github.com/TheKnightliestKnightofKnightlyKnights)
 * Testers: Adam, Tyler
 
 Team 3: Integration
