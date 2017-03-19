@@ -3,16 +3,16 @@ Think of this class as describing the methods that change when you change game m
 The class its self contains a basic version of the game play elements.
 
 # Methods
-## update(GameState, Integer) -> void
-#### General
+### update(GameState, Integer) -> void
+##### General
 Updates the level and gravity inside of the GameState based on the Integer provided.
-#### Basic
+##### Basic
 If the Integer is greater than 0 then the following happens.   
 Level is incremented by 1
 Gravity is Increased by 2%
 
-## nextTet(GameState) -> void 
-#### General
+### nextTet(GameState) -> void 
+##### General
 This is an abstract factory for creating a Tetromino and replacing the currentTet inside of the GameState.
-#### Basic
+##### Basic
 Randomly Selects a new Tetromino and places it at the position (130, -52), which is in the middle and just off the screen.
