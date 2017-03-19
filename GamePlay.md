@@ -1,9 +1,18 @@
-The specific object gameplay has the basic version and if you want something cooler you must extend!
-# Methods
+This class specifies how certain aspects of the game works that can possibly be changed.   
+Think of this class as describing the methods that change when you change game modes.  
+The class its self contains a basic version of the game play elements.
 
-## updateLevel(GameState, Integer lines) -> void 
-Updates Level based on lines
-Update the gravity based on the current level
+# Methods
+## update(GameState, Integer) -> void
+#### General
+Updates the level and gravity inside of the GameState based on the Integer provided.
+#### Basic
+If the Integer is greater than 0 then the following happens.   
+Level is incremented by 1
+Gravity is Increased by 2%
 
 ## nextTet(GameState) -> void 
-Makes a new Tetronimo for GameState
+#### General
+This is an abstract factory for creating a Tetromino and replacing the currentTet inside of the GameState.
+#### Basic
+Randomly Selects a new Tetromino and places it at the position (130, -52), which is in the middle and just off the screen.
