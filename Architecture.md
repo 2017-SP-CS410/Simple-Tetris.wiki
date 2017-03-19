@@ -12,4 +12,4 @@
 name :: Type :: [Constructor]
 
 #### Convention for methods
-name(Arguments) -> Return Type
+name(Argument Types) -> Return Type
