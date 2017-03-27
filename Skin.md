@@ -22,4 +22,4 @@ if the animationFrame is equal to 0(you'll have to find based on a reasonable ti
 if were not done animating we decrement the animationFrame, do some animation thing, return false
 
 ### background(GameState gs, Graphics g) -> void
-Change background based on every 10 levels
+Change background based on the level inside of GameState
