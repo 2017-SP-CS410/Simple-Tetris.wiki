@@ -5,11 +5,12 @@ The class its self contains a basic version of the game play elements.
 # Methods
 ### update(GameState, Integer) -> void
 ##### General
-Updates the level and gravity inside of the GameState based on the Integer provided.
+Updates the level, score, and gravity inside of the GameState based on the Integer provided.
 ##### Basic
 If the Integer is greater than 0 then the following happens.   
 Level is incremented by 1
 Gravity is Increased by 2%
+Score is incremented by the Integer
 
 ### nextTet(GameState) -> void 
 ##### General
